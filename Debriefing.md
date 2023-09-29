@@ -1,6 +1,8 @@
 De eerste maandag van de sprint zijn we aan de slag gegaan met de briefing en debriefing. Na de briefing met Mark hebben we met de groep een debriefing geschreven. Wingsan had deze dezelfde dag nog verstuurd.
 Dit was onze debriefing:
 
+Het document is hier te vinden:
+[briefingdebriefing OBA.docx](https://github.com/lisagjh/the-client-website/files/12764146/briefingdebriefing.OBA.docx)
 
 ## Debriefing: OBA familie overzichtspagina | FDND | squad D
 
