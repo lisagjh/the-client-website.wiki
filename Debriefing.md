@@ -1,7 +1,7 @@
 De eerste maandag van de sprint zijn we aan de slag gegaan met de briefing en debriefing. Na de briefing met Mark hebben we met de groep een debriefing geschreven. Wingsan had deze dezelfde dag nog verstuurd.
 Dit was onze debriefing:
 
-##Debriefing: OBA familie overzichtspagina | FDND | squad D
+## Debriefing: OBA familie overzichtspagina | FDND | squad D
 
 **Contactgegevens**
 * Bedrijfsnaam: openbare bibliotheek van Amsterdam
@@ -54,7 +54,7 @@ Dit was onze debriefing:
 
 ***
 
-##Feedback van Mark
+## Feedback van Mark
 
 Veel van de feedback ging over hoe dingen verwoord waren. 
 
