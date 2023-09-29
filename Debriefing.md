@@ -52,7 +52,35 @@ Dit was onze debriefing:
 * De website wordt nu voornamelijk gebruikt op de desktop. Er is wel een toename in mobiele gebruikers, dus de mobiele versie moet ook toegankelijk zijn. 
 
 
+***
+
 ##Feedback van Mark
+
+Veel van de feedback ging over hoe dingen verwoord waren. 
+
+### Feedback op deel achtergrondinformatie:
+
+OBA is breder dan dit, bekijk: 
+
+mediadragers:
+https://zoeken.oba.nl/?q=special%3AAll
+
+agenda 
+https://www.oba.nl/agenda
+
+de online diensten: https://www.oba.nl/collectie/digitale-bronnen/a-z.html
+
+cursusaanbod:
+https://www.oba.nl/leren/cursussen.html
+
+Het landelijk online aanbod:
+(je bent ook lid van de landelijke online bibliotheek als je lid bent van de oba voor ebooks, luisterboeken
+https://www.onlinebibliotheek.nl
+Voor de mijn.oba omgeving is het belangrijk dat het bovenstaande ook goed geïntegreerd wordt. Veel leden weten helemaal niet dat we zo'n breed aanbod hebben.
+
+En ook: 3rd space, je mag hier zijn zonder dat je iets hoeft te doen (transactie). Je hoeft niets te lezen, kopen of aangesproken worden op dat je niets aan het doen bent
+
+
 
 
 
