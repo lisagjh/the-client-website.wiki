@@ -51,3 +51,9 @@ Dit was onze debriefing:
 * De mijn-OBA omgeving is nu niet erg toegankelijk en ziet er niet aantrekkelijk uit, het is verwarrend en lastig te navigeren.
 * De website wordt nu voornamelijk gebruikt op de desktop. Er is wel een toename in mobiele gebruikers, dus de mobiele versie moet ook toegankelijk zijn. 
 
+
+##Feedback van Mark
+
+
+
+
