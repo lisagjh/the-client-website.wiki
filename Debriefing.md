@@ -1,6 +1,7 @@
 De eerste maandag van de sprint zijn we aan de slag gegaan met de briefing en debriefing. Na de briefing met Mark hebben we met de groep een debriefing geschreven. Wingsan had deze dezelfde dag nog verstuurd.
 Dit was onze debriefing:
 
+
 ## Debriefing: OBA familie overzichtspagina | FDND | squad D
 
 **Contactgegevens**
@@ -56,9 +57,9 @@ Dit was onze debriefing:
 
 ## Feedback van Mark
 
-Veel van de feedback ging over hoe dingen verwoord waren. 
+Veel van de feedback ging over hoe dingen verwoord waren, en dat de bibliotheek niet alleen om boeken gaat. 
 
-### Feedback op deel achtergrondinformatie:
+### Feedback achtergrondinformatie:
 
 OBA is breder dan dit, bekijk: 
 
@@ -81,7 +82,5 @@ Voor de mijn.oba omgeving is het belangrijk dat het bovenstaande ook goed geïnt
 En ook: 3rd space, je mag hier zijn zonder dat je iets hoeft te doen (transactie). Je hoeft niets te lezen, kopen of aangesproken worden op dat je niets aan het doen bent
 
 
-
-
-
+#### verwerking
 
