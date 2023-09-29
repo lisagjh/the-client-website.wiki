@@ -1,21 +1,21 @@
 De eerste maandag van de sprint zijn we aan de slag gegaan met de briefing en debriefing. Na de briefing met Mark hebben we met de groep een debriefing geschreven. Wingsan had deze dezelfde dag nog verstuurd.
 Dit was onze debriefing:
 
-**Debriefing: OBA familie overzichtspagina | FDND | squad D **
+## **Debriefing: OBA familie overzichtspagina | FDND | squad D **
 
-Contactgegevens
-•	Bedrijfsnaam: openbare bibliotheek van Amsterdam
-•	Voor-en achternaam contactpersoon: Mark Vos
-•	Contactgegevens van contactpersoon: m.vos@oba.nl, 0634500414 
-•	Datum aanvraag: 25 september 2023
-•	Datum oplevering: 13 oktober 2023
+**Contactgegevens**
+* Bedrijfsnaam: openbare bibliotheek van Amsterdam
+* Voor-en achternaam contactpersoon: Mark Vos
+* Contactgegevens van contactpersoon: m.vos@oba.nl, 0634500414 
+* Datum aanvraag: 25 september 2023
+* Datum oplevering: 13 oktober 2023
 
-Achtergrondinformatie
-•	Opdrachtgever: OBA, openbare bibliotheek van Amsterdam, 28 vestigingen, 2.5 miljoen uitleningen
-•	Aangeboden diensten: uitleenpunt voor boeken, openbare studieplekken met gratis wifi. 
-•	Unique selling points: de enige openbare bibliotheek in Amsterdam waar iedereen van alle leeftijden boeken kan lenen, waar je verbinding van mensen, cultuur en de stad kunt vinden. Ook is dit een belangrijke ‘3rd space’, een plek waar iedereen welkom is zonder dat er een transactie voor nodig is.
+**Achtergrondinformatie**
+* Opdrachtgever: OBA, openbare bibliotheek van Amsterdam, 28 vestigingen, 2.5 miljoen uitleningen
+* Aangeboden diensten: uitleenpunt voor boeken, openbare studieplekken met gratis wifi. 
+* Unique selling points: de enige openbare bibliotheek in Amsterdam waar iedereen van alle leeftijden boeken kan lenen, waar je verbinding van mensen, cultuur en de stad kunt vinden. Ook is dit een belangrijke ‘3rd space’, een plek waar iedereen welkom is zonder dat er een transactie voor nodig is.
 
-Opdrachtomschrijving
+**Opdrachtomschrijving**
 •	De openbare bibliotheek van Amsterdam wil graag in het mijn OBA platform een overzicht van alle abonnementen van een familie
 •	OBA wilt een toegankelijke mijn-oba omgeving, waar abonnees hun gegevens, betalingen, leningen, aanbevelingen en meer kunnen terugvinden en beheren, en waar onderscheid gemaakt wordt tussen de verschillende gebruikers van het abonnement.
 •	Hier kunnen gebruikers inzicht krijgen in hun uitleengeschiedenis, abonnementsvorm, openstaande boetes en gepersonaliseerde suggesties voor boeken, activiteiten, etc.
