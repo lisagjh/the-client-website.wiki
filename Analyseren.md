@@ -1,6 +1,8 @@
 User Story:
+
 Familieoverzicht abonnementen ontwerpen en ontwikkelen.
 Toon in een overzicht alle abonnementen van een familie met een verwijzing naar een indiviueel profiel van elk familielid.
+
 Functies:
 * Familieleden
 * Beschikbare diensten
