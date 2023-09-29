@@ -55,11 +55,10 @@ Het document is hier te vinden:
 * De website wordt nu voornamelijk gebruikt op de desktop. Er is wel een toename in mobiele gebruikers, dus de mobiele versie moet ook toegankelijk zijn. 
 
 
-***
 
-## Feedback van Mark
+## Feedback
 
-Veel van de feedback ging over hoe dingen verwoord waren, en dat de bibliotheek niet alleen om boeken gaat. 
+Veel van de feedback ging over hoe dingen verwoord waren, en dat de bibliotheek niet alleen om boeken gaat. Deze feedback nemen wij mee tijdens ons project.
 
 
 
