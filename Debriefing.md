@@ -21,23 +21,23 @@ Dit was onze debriefing:
 * Hier kunnen gebruikers inzicht krijgen in hun uitleengeschiedenis, abonnementsvorm, openstaande boetes en gepersonaliseerde suggesties voor boeken, activiteiten, etc.
 
  **Aanleiding**
-•	De OBA wil graag van fysiek naar hybride, overstappen op meer digitaal, een digitale klantcontactstrategie.
+* De OBA wil graag van fysiek naar hybride, overstappen op meer digitaal, een digitale klantcontactstrategie.
 
 **Doelstellingen**
-•	Een leven lang leren faciliteren voor elke leeftijdsgroep.
-•	Kennis, cultuur en informatie voor iedereen bereikbaar en toegankelijk maken.
-•	Reflectie, ontmoeting en betrokkenheid bij de stad en buurt stimuleren.
+* Een leven lang leren faciliteren voor elke leeftijdsgroep.
+* Kennis, cultuur en informatie voor iedereen bereikbaar en toegankelijk maken.
+* Reflectie, ontmoeting en betrokkenheid bij de stad en buurt stimuleren.
 
 **Oplevering**
-•	Beschrijf zo concreet mogelijk wat je oplevert (product/dienst/huisstijl)
-•	Een toegankelijke familie overzichtspagina voor abonnementen binnen het mijn OBA platform.
-•	Kopjes voor elke product of dienst, een zoekfunctie binnen de mijn OBA omgeving, een chatbot functie en visuele vormgeving voor meer toegankelijkheid
-•	Dataretentie: abonnees de beschikking geven over eigen data en de mogelijkheid om opgeslagen data te verwijderen.
-•	Een trendy huisstijl, deze moet overeenkomen met de OBA huisstijl. Bij verandering in huisstijl is een goede motivatie nodig.
+* Beschrijf zo concreet mogelijk wat je oplevert (product/dienst/huisstijl)
+* Een toegankelijke familie overzichtspagina voor abonnementen binnen het mijn OBA platform.
+* Kopjes voor elke product of dienst, een zoekfunctie binnen de mijn OBA omgeving, een chatbot functie en visuele vormgeving voor meer toegankelijkheid
+* Dataretentie: abonnees de beschikking geven over eigen data en de mogelijkheid om opgeslagen data te verwijderen.
+* Een trendy huisstijl, deze moet overeenkomen met de OBA huisstijl. Bij verandering in huisstijl is een goede motivatie nodig.
 
 **Randvoorwaarden**
-•	Technieken: HTML, CSS, JavaScript
-•	Op vrijdag 13 oktober leveren wij de basis van een mijn OBA omgeving website op.
+* Technieken: HTML, CSS, JavaScript
+* Op vrijdag 13 oktober leveren wij de basis van een mijn OBA omgeving website op.
 
 
 
