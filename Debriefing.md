@@ -1,7 +1,7 @@
 De eerste maandag van de sprint zijn we aan de slag gegaan met de briefing en debriefing. Na de briefing met Mark hebben we met de groep een debriefing geschreven. Wingsan had deze dezelfde dag nog verstuurd.
 Dit was onze debriefing:
 
-## **Debriefing: OBA familie overzichtspagina | FDND | squad D **
+## Debriefing: OBA familie overzichtspagina | FDND | squad D
 
 **Contactgegevens**
 * Bedrijfsnaam: openbare bibliotheek van Amsterdam
@@ -16,32 +16,32 @@ Dit was onze debriefing:
 * Unique selling points: de enige openbare bibliotheek in Amsterdam waar iedereen van alle leeftijden boeken kan lenen, waar je verbinding van mensen, cultuur en de stad kunt vinden. Ook is dit een belangrijke ‘3rd space’, een plek waar iedereen welkom is zonder dat er een transactie voor nodig is.
 
 **Opdrachtomschrijving**
-•	De openbare bibliotheek van Amsterdam wil graag in het mijn OBA platform een overzicht van alle abonnementen van een familie
-•	OBA wilt een toegankelijke mijn-oba omgeving, waar abonnees hun gegevens, betalingen, leningen, aanbevelingen en meer kunnen terugvinden en beheren, en waar onderscheid gemaakt wordt tussen de verschillende gebruikers van het abonnement.
-•	Hier kunnen gebruikers inzicht krijgen in hun uitleengeschiedenis, abonnementsvorm, openstaande boetes en gepersonaliseerde suggesties voor boeken, activiteiten, etc.
+* De openbare bibliotheek van Amsterdam wil graag in het mijn OBA platform een overzicht van alle abonnementen van een familie
+* OBA wilt een toegankelijke mijn-oba omgeving, waar abonnees hun gegevens, betalingen, leningen, aanbevelingen en meer kunnen terugvinden en beheren, en waar onderscheid gemaakt wordt tussen de verschillende gebruikers van het abonnement.
+* Hier kunnen gebruikers inzicht krijgen in hun uitleengeschiedenis, abonnementsvorm, openstaande boetes en gepersonaliseerde suggesties voor boeken, activiteiten, etc.
 
- Aanleiding
+ **Aanleiding**
 •	De OBA wil graag van fysiek naar hybride, overstappen op meer digitaal, een digitale klantcontactstrategie.
 
-Doelstellingen
+**Doelstellingen**
 •	Een leven lang leren faciliteren voor elke leeftijdsgroep.
 •	Kennis, cultuur en informatie voor iedereen bereikbaar en toegankelijk maken.
 •	Reflectie, ontmoeting en betrokkenheid bij de stad en buurt stimuleren.
 
-Oplevering
+**Oplevering**
 •	Beschrijf zo concreet mogelijk wat je oplevert (product/dienst/huisstijl)
 •	Een toegankelijke familie overzichtspagina voor abonnementen binnen het mijn OBA platform.
 •	Kopjes voor elke product of dienst, een zoekfunctie binnen de mijn OBA omgeving, een chatbot functie en visuele vormgeving voor meer toegankelijkheid
 •	Dataretentie: abonnees de beschikking geven over eigen data en de mogelijkheid om opgeslagen data te verwijderen.
 •	Een trendy huisstijl, deze moet overeenkomen met de OBA huisstijl. Bij verandering in huisstijl is een goede motivatie nodig.
 
-Randvoorwaarden
+**Randvoorwaarden**
 •	Technieken: HTML, CSS, JavaScript
 •	Op vrijdag 13 oktober leveren wij de basis van een mijn OBA omgeving website op.
 
 
 
-Relatie met andere projecten
+**Relatie met andere projecten**
 •	De pagina is een klein onderdeel van een groter systeem, namelijk van het mijn OBA platform.
 •	Dit project is het voorwerk van de digitalisering van producten en diensten van de OBA.
 Gebruikers van het eindresultaat
