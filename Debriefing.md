@@ -42,11 +42,12 @@ Dit was onze debriefing:
 
 
 **Relatie met andere projecten**
-•	De pagina is een klein onderdeel van een groter systeem, namelijk van het mijn OBA platform.
-•	Dit project is het voorwerk van de digitalisering van producten en diensten van de OBA.
-Gebruikers van het eindresultaat
-•	Doelgroep: gebruikers van familieabonnementen van de OBA, mensen van verschillende nationaliteiten en niveau digitale vaardigheid.
-•	OBA wil een laagdrempelige en toegankelijke omgeving voor hun gebruikers, dit dn oor minder tekst en meer visuele cues, een modern en overzichtelijk uiterlijk.
-•	De mijn-OBA omgeving is nu niet erg toegankelijk en ziet er niet aantrekkelijk uit, het is verwarrend en lastig te navigeren.
-•	De website wordt nu voornamelijk gebruikt op de desktop. Er is wel een toename in mobiele gebruikers, dus de mobiele versie moet ook toegankelijk zijn. 
+* De pagina is een klein onderdeel van een groter systeem, namelijk van het mijn OBA platform.
+* Dit project is het voorwerk van de digitalisering van producten en diensten van de OBA.
+
+**Gebruikers van het eindresultaat**
+* Doelgroep: gebruikers van familieabonnementen van de OBA, mensen van verschillende nationaliteiten en niveau digitale vaardigheid.
+* OBA wil een laagdrempelige en toegankelijke omgeving voor hun gebruikers, dit dn oor minder tekst en meer visuele cues, een modern en overzichtelijk uiterlijk.
+* De mijn-OBA omgeving is nu niet erg toegankelijk en ziet er niet aantrekkelijk uit, het is verwarrend en lastig te navigeren.
+* De website wordt nu voornamelijk gebruikt op de desktop. Er is wel een toename in mobiele gebruikers, dus de mobiele versie moet ook toegankelijk zijn. 
 
