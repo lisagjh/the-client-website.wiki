@@ -21,5 +21,10 @@ _Group sections by a section comment (optional). If possible, group style sheet 
 
 Ik heb in mijn CSS bij vrijwel elk deel een comment gezet met wat het is en vanaf waar het mijn code is, zoals buttons, overzicht lijst diensten en product, en de media query.
 
+4. Multimedia Fallback
+
+_Provide alternative contents for multimedia. For multimedia, such as images, videos, animated objects via canvas, make sure to offer alternative access. For images that means use of meaningful alternative text (alt) and for video and audio transcripts and captions, if available. Providing alternative contents is important for accessibility reasons: A blind user has few cues to tell what an image is about without @alt, and other users may have no way of understanding what video or audio contents are about either. (For images whose alt attributes would introduce redundancy, and for images whose purpose is purely decorative which you cannot immediately use CSS for, use no alternative text, as in alt="".)_
+
+Ik heb bij alle images een alt toegevoegd.
 
 
