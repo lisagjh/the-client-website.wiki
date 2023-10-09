@@ -12,5 +12,14 @@ Dit heb ik toegepast in mijn media query.
 
 
 2. Selector and declaration indentation
+
 _Separate selectors and declarations by new lines. Always start a new line for each selector and declaration._
+
+3. Section comments
+
+_Group sections by a section comment (optional). If possible, group style sheet sections together by using comments. Separate sections with new lines._
+
+Ik heb in mijn CSS bij vrijwel elk deel een comment gezet met wat het is en vanaf waar het mijn code is, zoals buttons, overzicht lijst diensten en product, en de media query.
+
+
 
