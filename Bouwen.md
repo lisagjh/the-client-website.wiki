@@ -34,6 +34,7 @@ _Sort declarations consistently within a project. In the absence of tooling to a
 
 Ik probeer al overal dezelfde volgorde aan te houden, maar dit lukt niet altijd. Hier wil ik vanaf nu meer op gaan letten en zoveel mogelijk aanpassen.
 Ik probeer me te houden aan deze volgorde:
+- display flex/grid, positioning
 - tekst styling
 - element styling, grootte, border enz.
 - padding & margin
