@@ -8,6 +8,7 @@ Ik heb de volgende 5 gekozen:
 1. Block content indentation
 
 _Indent all [block content](https://www.w3.org/TR/CSS21/syndata.html#block), that is rules within rules as well as declarations, so to reflect hierarchy and improve understanding._
+
 Dit heb ik toegepast in mijn media query.
 
 
