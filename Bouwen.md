@@ -33,3 +33,8 @@ Ik heb bij alle images een alt toegevoegd.
 _Sort declarations consistently within a project. In the absence of tooling to automate and enforce a consistent sort order, consider putting declarations in alphabetical order in order to achieve consistent code in a way that is easy to learn, remember, and manually maintain._
 
 Ik probeer al overal dezelfde volgorde aan te houden, maar dit lukt niet altijd. Hier wil ik vanaf nu meer op gaan letten en zoveel mogelijk aanpassen.
+Ik probeer me te houden aan deze volgorde:
+- tekst styling
+- element styling, grootte, border enz.
+- padding & margin
+- overige
