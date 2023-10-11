@@ -12,5 +12,4 @@ _Super om de beschikbare diensten onderdeel te maken van de mijn omgeving en fij
 
 Aan de hand hiervan heb ik een tweede kolom toegevoegd met een overzicht van producten. Deze is nog wel erg leeg, omdat ik alleen iets kon vinden over een telescoop die je kan lenen bij oba. 
 
-Hierna heb ik nog een 'meer informatie' knopje toegevoegd. Hiervoor heb ik float: right gebruikt, want ik kreeg hem anders gewoon neit 
-
+Als laatst heb ik een stukje tekst met een link en een icoon toegevoegd met 'meer informatie'. 
