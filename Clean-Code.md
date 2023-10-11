@@ -10,7 +10,7 @@ _Indent all [block content](https://www.w3.org/TR/CSS21/syndata.html#block), tha
 Dit heb ik toegepast in mijn media query.
 
 
-2. Selector and declaration indentation
+[2. Selector and Declaration Indentation](https://google.github.io/styleguide/htmlcssguide.html#Selector_and_Declaration_Separation)
 
 _Separate selectors and declarations by new lines. Always start a new line for each selector and declaration._
 
