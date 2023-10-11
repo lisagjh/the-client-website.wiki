@@ -1,5 +1,5 @@
 **vrijdag 29-9**
-Feedback design:
+**Feedback design:**
 
 Tom: ziet er netjes uit, duidelijke schetsen
 
