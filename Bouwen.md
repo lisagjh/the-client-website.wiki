@@ -12,4 +12,8 @@ _Super om de beschikbare diensten onderdeel te maken van de mijn omgeving en fij
 
 Aan de hand hiervan heb ik een tweede kolom toegevoegd met een overzicht van producten. Deze is nog wel erg leeg, omdat ik alleen iets kon vinden over een telescoop die je kan lenen bij oba. 
 
-Als laatst heb ik een stukje tekst met een link en een icoon toegevoegd met 'meer informatie'. 
+Als laatst heb ik een stukje tekst met een link en een icoon toegevoegd met 'meer informatie' en een aparte error/404 not found pagina gemaakt. 
+
+![Screenshot 2023-10-11 at 10-13-28 Mijn OBA - Diensten en Producten](https://github.com/lisagjh/the-client-website/assets/131701505/d88a7655-d654-4c35-ba37-44fb7741bf94)
+
+![Screenshot 2023-10-11 at 12-23-18 Pagina niet gevonden](https://github.com/lisagjh/the-client-website/assets/131701505/8eab65ad-9db8-45be-b531-4b82d201e87b)
