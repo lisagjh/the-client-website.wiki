@@ -7,7 +7,7 @@ Ook zei Mark iets over het toevoegen van een overzicht met activiteiten (zoals c
 
 Ik vond het ook erg leuk om te zien wat de mensen uit de andere squads hebben gemaakt, en heb hier ook weer inspiratie uit gehaald voor de volgende sprints. Zoals bijvoorbeeld de menu bar. Op mobiel vind ik hem te groot, en ik zag dat zij hem bijvoorbeeld naar boven hadden verplaatst en er een dropdown menu van hebben gemaakt. Dit vind ik zelf ook een betere oplossing ervoor. 
 
-Alle feedback:
+### Alle feedback
 * specifiek - filters, automatisch laten zien o.b.v. leeftijd
 * in frame of nieuwe pagina
 * opmaak zelfde houden overal
@@ -16,6 +16,7 @@ Alle feedback:
 * filter knop dienst / product
 * minder tekst !!!!
 * contrast vergroten
+
 
 algemene feedback / feedback van anderen die ik mee neem:
 * pijltjes gebruiken ipv scroll bar
