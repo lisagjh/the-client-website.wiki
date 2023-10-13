@@ -9,6 +9,26 @@ _Indent all [block content](https://www.w3.org/TR/CSS21/syndata.html#block), tha
 
 Dit heb ik toegepast in mijn media query.
 
+```css
+@media only screen and (min-width: 1024px) {
+  .lijst-container {
+    flex-direction: row;
+  }
+
+  .dienst-overzicht li {
+    display: flex;
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .product-overzicht li {
+    display: flex;
+    flex-direction: row;
+    text-align: left;
+  }
+}
+```
+
 
 [2. Selector and Declaration Indentation](https://google.github.io/styleguide/htmlcssguide.html#Selector_and_Declaration_Separation)
 
